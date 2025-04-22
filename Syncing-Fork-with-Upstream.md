@@ -1,6 +1,6 @@
-## Overview
+# Overview
 
-Purpose of this guide define the process of syncing this forked repository with that of the upstream project ([keycloak-2fa-email-authenticator](https://github.com/dasniko/keycloak-2fa-email-authenticator))
+Purpose of this guide define the process of syncing this forked repository with that of the upstream project ([keycloak-2fa-email-authenticator](https://github.com/mesutpiskin/keycloak-2fa-email-authenticator))
 
 - `main` branch is a **mirror of the upstream** and should never be directly modified.
 - `development` branch is where **our changes** (customization, branding, updates) are made.
@@ -8,12 +8,12 @@ Purpose of this guide define the process of syncing this forked repository with 
 
 ---
 
-## One-Time Setup (if not already done)
+# One-Time Setup (if not already done)
 
 Add the upstream remote to your local repo:
 
 ```bash
-git remote add upstream https://github.com/dasniko/keycloak-2fa-email-authenticator.git
+git remote add upstream https://github.com/mesutpiskin/keycloak-2fa-email-authenticator.git
 git fetch upstream
 ```
 
@@ -27,7 +27,7 @@ You should see both `origin` (fork) and `upstream` (original repo).
 
 ---
 
-## Syncing Workflow
+# Syncing Workflow
 
 ```bash
 # Fetch upstream changes
